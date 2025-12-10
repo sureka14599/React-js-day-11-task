@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.app-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.section {
+  background-color: #ffffff;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+button {
+  padding: 6px 12px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+input {
+  padding: 6px 8px;
+  margin-top: 8px;
+  width: 100%;
+  max-width: 280px;
+  box-sizing: border-box;
+}
